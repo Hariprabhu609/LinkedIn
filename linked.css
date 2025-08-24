@@ -1,0 +1,144 @@
+.head{
+  font-size: 32px;
+  color: #0073b1;
+  text-align: center;
+  margin-top: 30px;
+  font-weight: 800;
+  font-size: 2.5rem;
+}
+.head span{
+   background-color: #0073b1;
+  color: white;
+  padding: 0 4px;
+  border-radius: 3px;
+  text-align: center;
+  margin-top: 30px;
+  
+}
+.header{
+  margin-top: 60px;
+}
+.logo{
+  width: 400px;
+  height: 400px;
+  margin-right: 600px;
+  margin-top: 60px;
+  display: inline-block;
+  border-radius: 100px;
+}
+.login-box {
+  background-color: white;
+  padding: 30px 25px;
+  width: 350px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  margin-left: 400px;
+  margin-top: -399px;
+}
+.login-box h1 {
+  margin: 0 0 10px 0;
+  color: #0073b1;
+}
+.login-box p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+form input[type="text"],
+form input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.password {
+  position: relative;
+}
+.password show{
+  position: absolute;
+  right: 10px;
+  top: 12px;
+  font-size: 12px;
+  color: #0073b1;
+  cursor: pointer;
+  text-decoration: none;
+}
+.forgot {
+  font-size: 13px;
+  color: #0073b1;
+  text-decoration: none;
+  display: inline-block;
+  margin: 10px 0 20px 0;
+}
+.apple-signin {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #000;
+  border-radius: 25px;
+  background-color: white;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+.apple-signin img {
+  height: 18px;
+}
+#tool{
+  width: 350px;
+  height: 40px;
+  background-color: #0073b1;
+  color: white;
+  border-radius: 25px;
+  margin-top: 20px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center ;
+  align-items: center;
+  font-size: 16px;
+  
+}
+.l1{
+  width: 145px;
+  height: 2px;
+  background-color:grey;
+  margin-top: 30px;
+}
+#mac{
+  margin-left: 150px;
+  margin-top: -10px;
+}
+.l2{
+  width: 160px;
+  height: 2px;
+  background-color:grey;
+  margin-left: 180px;
+  margin-top: -30px;
+}
+a{
+  text-decoration: none;
+  color: #111;
+}
+h5{
+  display: inline;
+}
+nav,ul,li{
+  display: inline;
+  padding:2px;
+  margin-left: 50px;
+}
+.lop{
+  margin-left: 50px;
+}
+.row a{
+  color: #0073b1;
+  text-decoration: none;
+}
+
